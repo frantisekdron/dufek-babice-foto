@@ -221,10 +221,14 @@
           "revision": 1,
           "image": "P1195573-pred-nahled.bin",
           "download": "P1195573-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195573-po-2-nahled.bin",
+          "download": "P1195573-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195573-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195573-nahled-2.bin"
     },
     {
       "id": "P1195579",
@@ -236,10 +240,14 @@
           "revision": 1,
           "image": "P1195579-pred-nahled.bin",
           "download": "P1195579-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195579-po-2-nahled.bin",
+          "download": "P1195579-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195579-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195579-nahled-2.bin"
     },
     {
       "id": "P1195588",
@@ -295,10 +303,14 @@
           "revision": 1,
           "image": "P1195606-pred-nahled.bin",
           "download": "P1195606-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195606-po-2-nahled.bin",
+          "download": "P1195606-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195606-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195606-nahled-2.bin"
     },
     {
       "id": "P1195613",
@@ -310,9 +322,14 @@
           "revision": 1,
           "image": "P1195613-po-1-nahled.bin",
           "download": "P1195613-po-1-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195613-po-2-nahled.bin",
+          "download": "P1195613-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195613-nahled-1.bin"
+      "thumbnail": "P1195613-nahled-2.bin"
     },
     {
       "id": "P1195619",
@@ -339,10 +356,14 @@
           "revision": 1,
           "image": "P1195622-pred-nahled.bin",
           "download": "P1195622-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195622-po-2-nahled.bin",
+          "download": "P1195622-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195622-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195622-nahled-2.bin"
     },
     {
       "id": "P1195632",
@@ -369,10 +390,14 @@
           "revision": 1,
           "image": "P1195637-pred-nahled.bin",
           "download": "P1195637-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195637-po-2-nahled.bin",
+          "download": "P1195637-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195637-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195637-nahled-2.bin"
     },
     {
       "id": "P1195648",
@@ -414,10 +439,14 @@
           "revision": 1,
           "image": "P1195659-pred-nahled.bin",
           "download": "P1195659-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195659-po-2-nahled.bin",
+          "download": "P1195659-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195659-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195659-nahled-2.bin"
     },
     {
       "id": "P1195664",
@@ -429,10 +458,14 @@
           "revision": 1,
           "image": "P1195664-pred-nahled.bin",
           "download": "P1195664-pred-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "P1195664-po-2-nahled.bin",
+          "download": "P1195664-po-2-plne.bin"
         }
       ],
-      "thumbnail": "P1195664-nahled-1.bin",
-      "unchanged": true
+      "thumbnail": "P1195664-nahled-2.bin"
     },
     {
       "id": "P1195667",
