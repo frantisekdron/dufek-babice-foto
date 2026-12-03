@@ -1,0 +1,827 @@
+{
+  "defaultPhoto": "DJI_20261201100134_0445_D",
+  "photos": [
+    {
+      "id": "DJI_20261201100134_0445_D",
+      "title": "Okolí a počasí · 0445",
+      "before": "DJI_20261201100134_0445_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100134_0445_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100134_0445_D-po-1-nahled.bin",
+          "download": "DJI_20261201100134_0445_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100134_0445_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100150_0446_D",
+      "title": "Okolí a počasí · 0446",
+      "before": "DJI_20261201100150_0446_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100150_0446_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100150_0446_D-po-1-nahled.bin",
+          "download": "DJI_20261201100150_0446_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100150_0446_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100217_0447_D",
+      "title": "Dům a zahrada · 0447",
+      "before": "DJI_20261201100217_0447_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100217_0447_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100217_0447_D-po-1-nahled.bin",
+          "download": "DJI_20261201100217_0447_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100217_0447_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100229_0448_D",
+      "title": "Dům a zahrada · 0448",
+      "before": "DJI_20261201100229_0448_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100229_0448_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100229_0448_D-po-1-nahled.bin",
+          "download": "DJI_20261201100229_0448_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100229_0448_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100233_0449_D",
+      "title": "Dům a zahrada · 0449",
+      "before": "DJI_20261201100233_0449_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100233_0449_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100233_0449_D-po-1-nahled.bin",
+          "download": "DJI_20261201100233_0449_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100233_0449_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100244_0450_D",
+      "title": "Dům a zahrada · 0450",
+      "before": "DJI_20261201100244_0450_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100244_0450_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100244_0450_D-po-1-nahled.bin",
+          "download": "DJI_20261201100244_0450_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100244_0450_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100249_0451_D",
+      "title": "Okolí a počasí · 0451",
+      "before": "DJI_20261201100249_0451_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100249_0451_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100249_0451_D-po-1-nahled.bin",
+          "download": "DJI_20261201100249_0451_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100249_0451_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100306_0452_D",
+      "title": "Okolí a počasí · 0452",
+      "before": "DJI_20261201100306_0452_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100306_0452_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100306_0452_D-po-1-nahled.bin",
+          "download": "DJI_20261201100306_0452_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100306_0452_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100314_0453_D",
+      "title": "Dům a zahrada · 0453",
+      "before": "DJI_20261201100314_0453_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100314_0453_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100314_0453_D-po-1-nahled.bin",
+          "download": "DJI_20261201100314_0453_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100314_0453_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100320_0454_D",
+      "title": "Dům a zahrada · 0454",
+      "before": "DJI_20261201100320_0454_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100320_0454_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100320_0454_D-po-1-nahled.bin",
+          "download": "DJI_20261201100320_0454_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100320_0454_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100329_0455_D",
+      "title": "Dům a zahrada · 0455",
+      "before": "DJI_20261201100329_0455_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100329_0455_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100329_0455_D-po-1-nahled.bin",
+          "download": "DJI_20261201100329_0455_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100329_0455_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100334_0456_D",
+      "title": "Okolí a počasí · 0456",
+      "before": "DJI_20261201100334_0456_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100334_0456_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100334_0456_D-po-1-nahled.bin",
+          "download": "DJI_20261201100334_0456_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100334_0456_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100344_0457_D",
+      "title": "Okolí a počasí · 0457",
+      "before": "DJI_20261201100344_0457_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100344_0457_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100344_0457_D-po-1-nahled.bin",
+          "download": "DJI_20261201100344_0457_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100344_0457_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100353_0458_D",
+      "title": "Okolí a počasí · 0458",
+      "before": "DJI_20261201100353_0458_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100353_0458_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100353_0458_D-po-1-nahled.bin",
+          "download": "DJI_20261201100353_0458_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100353_0458_D-nahled-1.bin"
+    },
+    {
+      "id": "DJI_20261201100408_0459_D",
+      "title": "Okolí a počasí · 0459",
+      "before": "DJI_20261201100408_0459_D-pred-nahled.bin",
+      "beforeDownload": "DJI_20261201100408_0459_D-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "DJI_20261201100408_0459_D-po-1-nahled.bin",
+          "download": "DJI_20261201100408_0459_D-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "DJI_20261201100408_0459_D-nahled-1.bin"
+    },
+    {
+      "id": "P1195573",
+      "title": "Vstup, chodba a technické zázemí · 5573",
+      "before": "P1195573-pred-nahled.bin",
+      "beforeDownload": "P1195573-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195573-pred-nahled.bin",
+          "download": "P1195573-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195573-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195579",
+      "title": "Vstup, chodba a technické zázemí · 5579",
+      "before": "P1195579-pred-nahled.bin",
+      "beforeDownload": "P1195579-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195579-pred-nahled.bin",
+          "download": "P1195579-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195579-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195588",
+      "title": "Vstup, chodba a technické zázemí · 5588",
+      "before": "P1195588-pred-nahled.bin",
+      "beforeDownload": "P1195588-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195588-pred-nahled.bin",
+          "download": "P1195588-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195588-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195593",
+      "title": "Vstup, chodba a technické zázemí · 5593",
+      "before": "P1195593-pred-nahled.bin",
+      "beforeDownload": "P1195593-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195593-po-1-nahled.bin",
+          "download": "P1195593-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195593-nahled-1.bin"
+    },
+    {
+      "id": "P1195598",
+      "title": "Vstup, chodba a technické zázemí · 5598",
+      "before": "P1195598-pred-nahled.bin",
+      "beforeDownload": "P1195598-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195598-pred-nahled.bin",
+          "download": "P1195598-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195598-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195606",
+      "title": "Pokoj u vstupu · 5606",
+      "before": "P1195606-pred-nahled.bin",
+      "beforeDownload": "P1195606-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195606-pred-nahled.bin",
+          "download": "P1195606-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195606-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195613",
+      "title": "Pokoj u vstupu · 5613",
+      "before": "P1195613-pred-nahled.bin",
+      "beforeDownload": "P1195613-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195613-po-1-nahled.bin",
+          "download": "P1195613-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195613-nahled-1.bin"
+    },
+    {
+      "id": "P1195619",
+      "title": "Pokoj u vstupu · 5619",
+      "before": "P1195619-pred-nahled.bin",
+      "beforeDownload": "P1195619-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195619-pred-nahled.bin",
+          "download": "P1195619-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195619-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195622",
+      "title": "Obytný prostor a schody · 5622",
+      "before": "P1195622-pred-nahled.bin",
+      "beforeDownload": "P1195622-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195622-pred-nahled.bin",
+          "download": "P1195622-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195622-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195632",
+      "title": "Obytný prostor a schody · 5632",
+      "before": "P1195632-pred-nahled.bin",
+      "beforeDownload": "P1195632-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195632-pred-nahled.bin",
+          "download": "P1195632-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195632-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195637",
+      "title": "Obytný prostor a schody · 5637",
+      "before": "P1195637-pred-nahled.bin",
+      "beforeDownload": "P1195637-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195637-pred-nahled.bin",
+          "download": "P1195637-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195637-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195648",
+      "title": "Obytný prostor a schody · 5648",
+      "before": "P1195648-pred-nahled.bin",
+      "beforeDownload": "P1195648-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195648-pred-nahled.bin",
+          "download": "P1195648-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195648-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195656",
+      "title": "Obytný prostor a schody · 5656",
+      "before": "P1195656-pred-nahled.bin",
+      "beforeDownload": "P1195656-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195656-pred-nahled.bin",
+          "download": "P1195656-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195656-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195659",
+      "title": "Obytný prostor a schody · 5659",
+      "before": "P1195659-pred-nahled.bin",
+      "beforeDownload": "P1195659-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195659-pred-nahled.bin",
+          "download": "P1195659-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195659-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195664",
+      "title": "Obytný prostor a schody · 5664",
+      "before": "P1195664-pred-nahled.bin",
+      "beforeDownload": "P1195664-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195664-pred-nahled.bin",
+          "download": "P1195664-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195664-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195667",
+      "title": "Obytný prostor a schody · 5667",
+      "before": "P1195667-pred-nahled.bin",
+      "beforeDownload": "P1195667-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195667-pred-nahled.bin",
+          "download": "P1195667-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195667-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195674",
+      "title": "Chodba a pokoje v patře · 5674",
+      "before": "P1195674-pred-nahled.bin",
+      "beforeDownload": "P1195674-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195674-pred-nahled.bin",
+          "download": "P1195674-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195674-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195677",
+      "title": "Chodba a pokoje v patře · 5677",
+      "before": "P1195677-pred-nahled.bin",
+      "beforeDownload": "P1195677-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195677-pred-nahled.bin",
+          "download": "P1195677-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195677-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195682",
+      "title": "Chodba a pokoje v patře · 5682",
+      "before": "P1195682-pred-nahled.bin",
+      "beforeDownload": "P1195682-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195682-pred-nahled.bin",
+          "download": "P1195682-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195682-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195692",
+      "title": "Chodba a pokoje v patře · 5692",
+      "before": "P1195692-pred-nahled.bin",
+      "beforeDownload": "P1195692-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195692-pred-nahled.bin",
+          "download": "P1195692-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195692-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195702",
+      "title": "Chodba a pokoje v patře · 5702",
+      "before": "P1195702-pred-nahled.bin",
+      "beforeDownload": "P1195702-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195702-pred-nahled.bin",
+          "download": "P1195702-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195702-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195708",
+      "title": "Chodba a pokoje v patře · 5708",
+      "before": "P1195708-pred-nahled.bin",
+      "beforeDownload": "P1195708-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195708-pred-nahled.bin",
+          "download": "P1195708-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195708-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195712",
+      "title": "Koupelna s vanou · 5712",
+      "before": "P1195712-pred-nahled.bin",
+      "beforeDownload": "P1195712-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195712-pred-nahled.bin",
+          "download": "P1195712-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195712-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195719",
+      "title": "Koupelna s vanou · 5719",
+      "before": "P1195719-pred-nahled.bin",
+      "beforeDownload": "P1195719-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195719-pred-nahled.bin",
+          "download": "P1195719-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195719-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195722",
+      "title": "Koupelna s vanou · 5722",
+      "before": "P1195722-pred-nahled.bin",
+      "beforeDownload": "P1195722-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195722-pred-nahled.bin",
+          "download": "P1195722-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195722-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195736",
+      "title": "Koupelna s vanou · 5736",
+      "before": "P1195736-pred-nahled.bin",
+      "beforeDownload": "P1195736-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195736-pred-nahled.bin",
+          "download": "P1195736-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195736-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195739",
+      "title": "Chodba a pokoje v patře · 5739",
+      "before": "P1195739-pred-nahled.bin",
+      "beforeDownload": "P1195739-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195739-pred-nahled.bin",
+          "download": "P1195739-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195739-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195749",
+      "title": "Chodba a pokoje v patře · 5749",
+      "before": "P1195749-pred-nahled.bin",
+      "beforeDownload": "P1195749-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195749-pred-nahled.bin",
+          "download": "P1195749-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195749-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195755",
+      "title": "Chodba a pokoje v patře · 5755",
+      "before": "P1195755-pred-nahled.bin",
+      "beforeDownload": "P1195755-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195755-pred-nahled.bin",
+          "download": "P1195755-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195755-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195757",
+      "title": "Chodba a pokoje v patře · 5757",
+      "before": "P1195757-pred-nahled.bin",
+      "beforeDownload": "P1195757-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195757-pred-nahled.bin",
+          "download": "P1195757-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195757-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195769",
+      "title": "Koupelna s lamelovým dekorem · 5769",
+      "before": "P1195769-pred-nahled.bin",
+      "beforeDownload": "P1195769-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195769-pred-nahled.bin",
+          "download": "P1195769-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195769-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195772",
+      "title": "Koupelna s lamelovým dekorem · 5772",
+      "before": "P1195772-pred-nahled.bin",
+      "beforeDownload": "P1195772-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195772-pred-nahled.bin",
+          "download": "P1195772-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195772-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195777",
+      "title": "Koupelna s lamelovým dekorem · 5777",
+      "before": "P1195777-pred-nahled.bin",
+      "beforeDownload": "P1195777-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195777-pred-nahled.bin",
+          "download": "P1195777-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195777-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195789",
+      "title": "Chodba a pokoje v patře · 5789",
+      "before": "P1195789-pred-nahled.bin",
+      "beforeDownload": "P1195789-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195789-po-1-nahled.bin",
+          "download": "P1195789-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195789-nahled-1.bin"
+    },
+    {
+      "id": "P1195794",
+      "title": "Chodba a pokoje v patře · 5794",
+      "before": "P1195794-pred-nahled.bin",
+      "beforeDownload": "P1195794-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195794-pred-nahled.bin",
+          "download": "P1195794-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195794-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195797",
+      "title": "Chodba a pokoje v patře · 5797",
+      "before": "P1195797-pred-nahled.bin",
+      "beforeDownload": "P1195797-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195797-pred-nahled.bin",
+          "download": "P1195797-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195797-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195811",
+      "title": "Chodba a pokoje v patře · 5811",
+      "before": "P1195811-pred-nahled.bin",
+      "beforeDownload": "P1195811-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195811-pred-nahled.bin",
+          "download": "P1195811-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195811-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195812",
+      "title": "Chodba a pokoje v patře · 5812",
+      "before": "P1195812-pred-nahled.bin",
+      "beforeDownload": "P1195812-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195812-pred-nahled.bin",
+          "download": "P1195812-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195812-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195817",
+      "title": "Vstup, chodba a technické zázemí · 5817",
+      "before": "P1195817-pred-nahled.bin",
+      "beforeDownload": "P1195817-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195817-pred-nahled.bin",
+          "download": "P1195817-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195817-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195822",
+      "title": "Vstup, chodba a technické zázemí · 5822",
+      "before": "P1195822-pred-nahled.bin",
+      "beforeDownload": "P1195822-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195822-pred-nahled.bin",
+          "download": "P1195822-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195822-nahled-1.bin",
+      "unchanged": true
+    },
+    {
+      "id": "P1195828",
+      "title": "Vstup, chodba a technické zázemí · 5828",
+      "before": "P1195828-pred-nahled.bin",
+      "beforeDownload": "P1195828-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "P1195828-pred-nahled.bin",
+          "download": "P1195828-pred-plne.bin"
+        }
+      ],
+      "thumbnail": "P1195828-nahled-1.bin",
+      "unchanged": true
+    }
+  ]
+}
